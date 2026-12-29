@@ -5,7 +5,7 @@ const APPS = [
     icon: "sudoku",
     color: "#4656c9",
     name: { zh: "数独工坊：高阶技巧训练", en: "Sudoku Craft: Pattern Trainer" },
-    description: { zh: "玩数独，练习九种逻辑解题技巧", en: "Sudoku puzzles and solving tips" },
+    description: { zh: "玩数独，练习 18 种逻辑解题技巧", en: "Sudoku puzzles and 18 solving techniques" },
     url: "https://i2yc.github.io/sudoku-play/"
   },
   {
