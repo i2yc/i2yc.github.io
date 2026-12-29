@@ -47,7 +47,7 @@ const APPS = [
     icon: "💇‍♀️",
     color: "#9c4a6b",
     name: { zh: "AI 换发型", en: "AI Hairstyle Try-On" },
-    description: { zh: "上传照片，保留五官脸型，试试不同新发型", en: "Try new hairstyles locally while keeping your exact face" },
+    description: { zh: "上传照片，AI 生成新发型，保留五官和脸型", en: "Upload a photo and try AI-generated hairstyles while keeping your face" },
     url: "https://i2yc.github.io/hair-style/"
   }
 ];
