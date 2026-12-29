@@ -1,0 +1,39 @@
+// Edit this list to add, remove, or reorder apps.
+// icon can be an emoji (e.g. "🧩") or one of: sudoku, cards, face, memory, music.
+const APPS = [
+  {
+    icon: "sudoku",
+    color: "#4656c9",
+    name: { zh: "数独工坊：高阶技巧训练", en: "Sudoku Craft: Pattern Trainer" },
+    description: { zh: "玩数独，练习九种逻辑解题技巧", en: "Sudoku puzzles and solving tips" },
+    url: "https://i2yc.github.io/sudoku-play/"
+  },
+  {
+    icon: "cards",
+    color: "#cf5b45",
+    name: { zh: "升级工坊", en: "Sheng Ji Craft: Tractor Trainer" },
+    description: { zh: "玩升级，练习拖拉机出牌技巧", en: "Play Sheng Ji and learn tractors" },
+    url: "https://i2yc.github.io/shengji-play/"
+  },
+  {
+    icon: "face",
+    color: "#bd527f",
+    name: { zh: "AI 颜值打分", en: "Face Score" },
+    description: { zh: "趣味颜值打分与 AI 年龄预测", en: "Fun ratings and AI age estimates" },
+    url: "https://i2yc.github.io/face-score/"
+  },
+  {
+    icon: "memory",
+    color: "#278575",
+    name: { zh: "记忆小测", en: "Memory Check" },
+    description: { zh: "按年龄段调整难度的认知小练习", en: "Brain exercises for your age group" },
+    url: "https://i2yc.github.io/memory-check/"
+  },
+  {
+    icon: "music",
+    color: "#b87820",
+    name: { zh: "唱歌打分", en: "Sing Score" },
+    description: { zh: "跟着伴奏唱歌，看看音准和节奏", en: "Sing with music and get scored" },
+    url: "https://i2yc.github.io/sing-score/"
+  }
+];
