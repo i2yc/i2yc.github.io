@@ -35,5 +35,12 @@ const APPS = [
     name: { zh: "唱歌打分", en: "Sing Score" },
     description: { zh: "跟着伴奏唱歌，看看音准和节奏", en: "Sing with music and get scored" },
     url: "https://i2yc.github.io/sing-score/"
+  },
+  {
+    icon: "🐶",
+    color: "#e08a3c",
+    name: { zh: "狗狗品种与颜值", en: "Dog Score" },
+    description: { zh: "拍狗狗照片或短视频，猜品种、年龄段和颜值", en: "Photo or video of a dog: breed, age range, and looks" },
+    url: "https://i2yc.github.io/dog-score/"
   }
 ];
