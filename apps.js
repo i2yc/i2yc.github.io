@@ -43,4 +43,11 @@ const APPS = [
     description: { zh: "拍狗狗照片或短视频，猜品种、年龄段和颜值", en: "Photo or video of a dog: breed, age range, and looks" },
     url: "https://i2yc.github.io/dog-score/"
   }
+  ,{
+    icon: "💇‍♀️",
+    color: "#9c4a6b",
+    name: { zh: "AI 换发型", en: "AI Hairstyle Try-On" },
+    description: { zh: "上传照片，保留五官脸型，试试不同新发型", en: "Try new hairstyles locally while keeping your exact face" },
+    url: "https://i2yc.github.io/hair-style/"
+  }
 ];
