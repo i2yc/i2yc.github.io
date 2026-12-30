@@ -57,4 +57,11 @@ const APPS = [
     description: { zh: "会说普通话也能学：上海话、成都话、长沙话与西安话发音、日常用语、多种练习和间隔复习", en: "Learn Shanghainese, Chengdu Sichuanese, Changsha Xiang & Xi'an Guanzhong from Mandarin: pronunciation, daily phrases, and spaced review" },
     url: "https://i2yc.github.io/shanghainese-learn/"
   }
+  ,{
+    icon: "🃏",
+    color: "#1f6a47",
+    name: { zh: "升级单机版", en: "Sheng Ji Solo" },
+    description: { zh: "双副牌升级（拖拉机）单人完整对局，三位多难度 AI 同桌对战", en: "Full two-deck Sheng Ji (Tractor) games solo against 3 AI bots" },
+    url: "https://i2yc.github.io/shengji-solo/"
+  }
 ];
