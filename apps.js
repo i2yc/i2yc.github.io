@@ -54,7 +54,7 @@ const APPS = [
     icon: "🗣️",
     color: "#b8402f",
     name: { zh: "方言入门", en: "Dialect Basics" },
-    description: { zh: "会说普通话也能学：上海话、成都话与长沙话发音、日常用语、多种练习和间隔复习", en: "Learn Shanghainese, Chengdu Sichuanese & Changsha Xiang from Mandarin: pronunciation, daily phrases, and spaced review" },
+    description: { zh: "会说普通话也能学：上海话、成都话、长沙话与西安话发音、日常用语、多种练习和间隔复习", en: "Learn Shanghainese, Chengdu Sichuanese, Changsha Xiang & Xi'an Guanzhong from Mandarin: pronunciation, daily phrases, and spaced review" },
     url: "https://i2yc.github.io/shanghainese-learn/"
   }
 ];
