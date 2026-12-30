@@ -50,4 +50,11 @@ const APPS = [
     description: { zh: "上传照片，AI 生成新发型，保留五官和脸型", en: "Upload a photo and try AI-generated hairstyles while keeping your face" },
     url: "https://i2yc.github.io/hair-style/"
   }
+  ,{
+    icon: "🗣️",
+    color: "#b8402f",
+    name: { zh: "上海话入门", en: "Shanghainese Basics" },
+    description: { zh: "会说普通话也能学：上海话发音、30 句日常用语和间隔复习", en: "Learn Shanghainese from Mandarin: pronunciation, 30 daily phrases, and spaced review" },
+    url: "https://i2yc.github.io/shanghainese-learn/"
+  }
 ];
