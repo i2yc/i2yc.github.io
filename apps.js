@@ -64,4 +64,11 @@ const APPS = [
     description: { zh: "双副牌升级（拖拉机）单人完整对局，三位多难度 AI 同桌对战", en: "Full two-deck Sheng Ji (Tractor) games solo against 3 AI bots" },
     url: "https://i2yc.github.io/shengji-solo/"
   }
+  ,{
+    icon: "🎴",
+    color: "#1a5c6b",
+    name: { zh: "升级联机版", en: "Sheng Ji Online" },
+    description: { zh: "和好友手机建房实时联机打升级，支持电脑补位与断线重连", en: "Real-time 4-player online Sheng Ji rooms with friends, bot fill & reconnect" },
+    url: "https://i2yc.github.io/shengji-online/"
+  }
 ];
